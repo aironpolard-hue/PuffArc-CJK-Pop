@@ -1,0 +1,57 @@
+PuffArc CJK Pop 1.000
+SIL Open Font License 1.1
+Modified compilation with adjusted outlines, spacing and metrics.
+
+Copyright 2023 The Bobohei Project Authors (https://github.com/maoken-fonts/KNBobohei)
+(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+Copyright 2021 The Dongle Project Authors (https://github.com/yangheeryu/Dongle)
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)
+Copyright 2013 Google LLC
+Copyright 2026 PuffArc CJK Project Authors
+
+KNBobohei-Bold.ttf
+Version 1.710;March 18, 2023
+https://github.com/maoken-fonts/KNBobohei/releases/tag/v1.710
+SHA256 4d641bd7885bed7e32eb823723c93259d9678923c4606803fa96d080af465825
+
+NotoSansKR[wght].ttf
+Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603
+https://github.com/google/fonts/tree/main/ofl/notosanskr
+SHA256 194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252
+
+ZenKakuGothicNew-Black.ttf
+Version 1.002
+https://github.com/google/fonts/tree/main/ofl/zenkakugothicnew
+SHA256 795819a979184981842994d8f4eb9e14ce443d687bd5e731d6ca67ded8f92261
+
+Figtree[wght].ttf
+Version 2.002
+https://github.com/google/fonts/tree/main/ofl/figtree
+SHA256 26ad3db9b31ff7dde67a91ff515d022d2f495cd506590699cf264f0bfe6fb714
+
+NotoSansSC[wght].ttf
+Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+SHA256 a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da
+
+Dongle-Bold.ttf
+Version 2.000
+https://github.com/google/fonts/tree/main/ofl/dongle
+SHA256 944c498c0d1a1832ab36f173b1b3aa5ae77b2a914e00c4d79e05338fae36472d
+
+NotoSansSymbols2-Regular.ttf
+Version 2.008; ttfautohint (v1.8.4.7-5d5b)
+https://github.com/google/fonts/tree/main/ofl/notosanssymbols2
+SHA256 7d5fb73b7ca67a6798101741f5d280a3d016a56a197afcd4199dbb57b4b82a21
+
+NotoSansSymbols[wght].ttf
+Version 2.003
+https://github.com/google/fonts/tree/main/ofl/notosanssymbols
+SHA256 f7e7e04b4a24b6c78893d50cbfd2b2f6cae49617ab047bfef668d252adb128f7
+
+NotoEmoji[wght].ttf
+Version 3.002
+https://github.com/google/fonts/tree/main/ofl/notoemoji
+SHA256 de6c18832938afc99caf132b39d6a30a19bac7f2e812e28db2535b4608d27551

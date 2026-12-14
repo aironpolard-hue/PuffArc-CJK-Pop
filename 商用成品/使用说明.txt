@@ -1,0 +1,17 @@
+PuffArc CJK Pop 1.000  |  游戏字体使用说明
+
+在 Windows 上双击 PuffArcCJKPop-Regular.ttf 即可预览或安装。在游戏引擎中直接导入 TTF，选择 PuffArc CJK Pop。字体本身已经是粗体。制作静态字图集时，请把实际文案中的字符加入图集。
+
+本字体按 SIL Open Font License 1.1 发布。可以免费用于商业游戏、应用、广告和视频，也可以随游戏嵌入和分发。游戏本身可以闭源、收费。
+
+随游戏分发字体或其修改版时，请一并保留 Licenses 里的版权声明和许可全文，可放入游戏的第三方许可目录。仅发布渲染后的图片或视频，无需附上字体授权。字体不能单独出售。再修改、分发字体时须继续遵守 OFL 1.1 及保留字体名条款。
+
+中文主体来自荆南波波黑 v1.710，韩文主体来自 Noto Sans KR，假名主要来自 Zen Kaku Gothic New，英文和数字主要来自 Figtree。另用 Noto Sans SC、Dongle、Noto Sans Symbols、Noto Sans Symbols 2 和 Noto Emoji 补字。部分字形重新绘制，并调整了字重、圆角、间距和基线。字体来源、版本及原始文件校验值见 Licenses/NOTICE.txt。
+
+适用范围
+支持横排简繁中文、现代韩文、日文、英文和多种符号。中日共用汉字以中文造型为主，未按系统语言切换地区字形。表情为单色单字形，未加入复杂组合表情和竖排替换。韩文及带浊音假名建议使用 NFC 预组合文本。
+
+来源与许可
+https://github.com/maoken-fonts/KNBobohei/releases/tag/v1.710
+https://github.com/google/fonts/tree/main/ofl
+https://openfontlicense.org/open-font-license-official-text/
